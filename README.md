@@ -13,8 +13,9 @@ Systems • AI Infrastructure • Web Applications
 ---
 
 ### Ventures
-* **[Sonar AI](https://sonartite.uz)** — Researching next-gen IDE ecosystems.
-* **[Nythera](https://nythera.uz)** — High-end engineering studio.
+<!-- * **[Sonar AI](https://sonartite.uz)** — Researching next-gen IDE ecosystems.
+* **[Nythera](https://nythera.uz)** — High-end engineering studio. -->
+(currently nothing)
 
 ---
 
