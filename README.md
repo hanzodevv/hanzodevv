@@ -13,7 +13,7 @@ Systems • AI Infrastructure • Web Applications
 ---
 
 ### Most Used Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hanzodevv&langs_count=10&theme=transparent)
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hanzodevv&langs_count=10&theme=github_dark)
 
 ---
 
