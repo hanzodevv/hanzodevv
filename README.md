@@ -12,6 +12,12 @@ Systems • AI Infrastructure • Web Applications
 
 ---
 
+### Top Languages
+
+![Top Langs](https://github-readme-stats-w7z6.vercel.app/api/top-langs/?username=hanzodevv&langs_count=10&layout=compact&theme=transparent&hide_border=true&hide=html,css,scss)
+
+---
+
 ### Ventures
 <!-- * **[Sonar AI](https://sonartite.uz)** — Researching next-gen IDE ecosystems.
 * **[Nythera](https://nythera.uz)** — High-end engineering studio. -->
